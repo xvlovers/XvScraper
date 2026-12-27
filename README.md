@@ -1,91 +1,174 @@
-Scrapex
 
-A modular collection of website scrapers and data extraction tools.
+<div align="center">
 
-Scrapex is a JavaScript-based toolkit containing various website scrapers designed to extract, parse, and process publicly accessible web data through simple and reusable scripts.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=200&section=header&text=Scrapex&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=A%20modular%20collection%20of%20website%20scrapers&descAlignY=58&descSize=16" />
+
+<br/>
+
+**A modular collection of website scrapers and data extraction tools.**
+
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=android&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Xvlovers-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xvlovers)
+
+</div>
+
+---
+
+## ✦ About
+
+**Scrapex** is a JavaScript-based toolkit containing various website scrapers designed to extract, parse, and process publicly accessible web data through simple and reusable scripts.
 
 Built for developers who need lightweight, flexible, and practical scraping utilities.
 
-Features
+---
 
-- Multi-Website Support — Separate scrapers for different websites and platforms.
-- Modular Architecture — Each scraper operates independently.
-- Lightweight — Simple execution without unnecessary dependencies.
-- Data Extraction — Extract structured information from supported websites.
-- Flexible Output — Process extracted data into usable formats.
-- Easy Integration — Reuse scraper modules in other JavaScript projects.
+## ✦ Features
 
-Project Structure
+<table>
+<tr>
+<td width="50%">
+
+**Multi-Website Support**
+Separate scrapers for different platforms.
+
+**Modular Architecture**
+Each scraper operates independently.
+
+**Lightweight**
+Simple execution without unnecessary dependencies.
+
+</td>
+<td width="50%">
+
+**Structured Output**
+Consistent JSON output across all scrapers.
+
+**Easy Integration**
+Reuse scraper modules in other projects.
+
+**Termux Friendly**
+Compatible with Node.js on Android.
+
+</td>
+</tr>
+</table>
+
+---
+
+## ✦ Project Strutilitie
 
 Scrapex/
-├── scrapers/
-│   ├── example.js
-│   ├── website-a.js
-│   └── website-b.js
-├── utils/
-│   └── helpers.js
+├── stalk/
+├── search/
+├── streaming/
+├── ecommerce/
+├── upload/
 ├── package.json
 ├── LICENSE
 └── README.md
 
-Requirements
+---
 
-- Node.js 18+
-- npm
+## ✦ Requirements
 
-Installation
+| Tool | Version |
+|------|---------|
+| Node.js | 18+ |
+| npm | latest |
 
+---
+
+## ✦ Installation
+bash
 git clone https://github.com/Xvlovers/Scrapex.git
 cd Scrapex
 npm install
 
-Usage
-
-Run an individual scraper directly:
-
-node example.js
-
-Or execute a scraper from its directory:
-
-node scrapers/website-a.js
-
-Each scraper may have its own arguments, configuration, and output structure. Refer to the corresponding source file for usage instructions.
-
-Supported Websites
-
-Supported websites and platforms depend on the available scraper modules.
-
-Platform| Scraper| Status
-Website A| "website-a.js"| Available
-Website B| "website-b.js"| Available
-
-This list will be updated as new scrapers are added.
-
-Development
-
-Contributions, improvements, and bug reports are welcome.
-
-When adding a new scraper, keep the implementation independent, readable, and consistent with the existing project structure.
-
-Disclaimer
-
-This project is intended for educational purposes, research, and legitimate data extraction.
-
-- Respect website terms of service.
-- Follow applicable privacy and data protection laws.
-- Do not use this project to access private or restricted information.
-- Respect rate limits and website security mechanisms.
-
-Users are responsible for how they use this software.
-
-Author
-
-Xvlovers
-
-GitHub: "@Xvlovers" (https://github.com/Xvlovers)
 
 ---
 
-<p align="center">
-  Built with JavaScript by <b>Xvlovers</b>
-</p>
+✦ Usage
+
+Run any scraper directly:
+
+bash
+node <category>/<scraper>.js <args>
+
+
+Each scraper has its own arguments and output structure. Refer to the corresponding source file for usage instructions.
+
+---
+
+✦ Supported Platforms
+
+Platform Scraper Status
+TikTok (stalk) stalk/ttstalk.js ✅ Available
+Instagram (stalk) stalk/igstalk.js ✅ Available
+Roblox (stalk) stalk/robloxstalk.js ✅ Available
+Minecraft (stalk) stalk/mcstalk.js ✅ Available
+Pinterest (search) search/pinterest-search.js ✅ Available
+Donghive (streaming) streaming/donghive.js ✅ Available
+Snow Stone Store (products) ecommerce/snowstone-products.js ✅ Available
+Catbox (upload) upload/catbox-upload.js ✅ Available
+Litterbox (upload) upload/litterbox-upload.js ✅ Available
+Tmpfiles (upload) upload/tmpfiles-upload.js ✅ Available
+
+This list will be updated as new scrapers are added.
+
+---
+
+✦ Output Format
+
+All scrapers return consistent JSON output.
+
+---
+
+✦ Development
+
+Contributions, improvements, and bug reports are welcome.
+
+When adding a new scraper:
+
+· Keep the implementation independent.
+· Use CommonJS.
+· Include proper error handling.
+· Follow the existing output format.
+
+---
+
+✦ Disclaimer
+
+This project is intended for educational purposes, research, and legitimate data extraction.
+
+· Respect website terms of service.
+· Follow applicable privacy and data protection laws.
+· Do not use this project to access private or restricted information.
+· Respect rate limits and website security mechanisms.
+
+Users are responsible for how they use this software.
+
+---
+
+<div align="center">
+
+✦ Author
+
+Xvlovers
+
+https://img.shields.io/badge/GitHub-Xvlovers-181717?style=for-the-badge&logo=github&logoColor=white
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=120&section=footer" />
+
+<sub>Built with JavaScript by <b>Xvlovers</b></sub>
+
+</div>
