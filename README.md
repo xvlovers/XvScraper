@@ -1,13 +1,17 @@
-
+html
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=200&section=header&text=Scrapex&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=A%20modular%20collection%20of%20website%20scrapers&descAlignY=58&descSize=16" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=220&section=header&text=Scrapex&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=A%20modular%20collection%20of%20website%20scrapers&descAlignY=60&descSize=16" />
 
 <br/>
 
 **A modular collection of website scrapers and data extraction tools.**
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Lightweight+scraping+toolkit;Modular+%26+reusable+scripts;Built+for+Termux+%26+Node.js;Consistent+JSON+output" alt="Typing SVG" />
+
+<br/><br/>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -63,7 +67,9 @@ Compatible with Node.js on Android.
 
 ---
 
-## ✦ Project Strutilitie
+## ✦ Project Structure
+
+
 
 Scrapex/
 ├── stalk/
@@ -74,6 +80,8 @@ Scrapex/
 ├── package.json
 ├── LICENSE
 └── README.md
+
+
 
 ---
 
@@ -87,6 +95,7 @@ Scrapex/
 ---
 
 ## ✦ Installation
+
 bash
 git clone https://github.com/Xvlovers/Scrapex.git
 cd Scrapex
