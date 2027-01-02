@@ -125,6 +125,7 @@ Roblox (stalk) stalk/robloxstalk.js ✅ Available
 Minecraft (stalk) stalk/mcstalk.js ✅ Available
 Pinterest (search) search/pinterest-search.js ✅ Available
 TikTok (search) search/tiktok-search.js ✅ Available
+Pixiv (search) search/pixiv-search.js ✅ Available
 Donghive (streaming) streaming/donghive.js ✅ Available
 Snow Stone Store (products) ecommerce/snowstone-products.js ✅ Available
 Catbox (upload) upload/catbox-upload.js ✅ Available
